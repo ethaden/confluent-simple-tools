@@ -10,7 +10,7 @@ readme = "README.md"
 python = "^3.12"
 requests-html = "*"
 lxml = "^6.0.0"
-lxml-html-clean = "^0.4.2"
+lxml-html-clean = "^0.4.4"
 
 
 [build-system]
